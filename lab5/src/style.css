@@ -1,0 +1,13 @@
+/* Thêm font chữ hiện đại và màu nền dịu mắt */
+body {
+    background-color: #f0f2f5; /* Màu xám xanh facebook */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Hiệu ứng khi di chuột vào card */
+.hover-effect {
+    transition: transform 0.2s ease-in-out;
+}
+.hover-effect:hover {
+    transform: translateY(-5px);
+}
